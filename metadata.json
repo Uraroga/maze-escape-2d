@@ -1,0 +1,5 @@
+{
+  "name": "React 2D Maze Game",
+  "description": "A fully functional 2D maze game built with React, TypeScript, and Tailwind CSS. Features include multiple generation algorithms (DFS, Prim's), seeded mazes for reproducibility, keyboard and mobile (swipe/joystick) controls, and an animated player character.",
+  "requestFramePermissions": []
+}

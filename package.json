@@ -1,5 +1,5 @@
 {
-  "name": "react-2d-maze-game",
+  "name": "react-3d-maze-game",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,8 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react": "18.2.0",
+    "three": "0.160.0",
+    "@react-three/fiber": "8.15.16",
+    "@react-three/drei": "9.99.0",
+    "uuid": "9.0.1",
+    "scheduler": "0.23.0",
+    "react-dom": "^19.2.3"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
